@@ -1,0 +1,26 @@
+name: split_bill_app
+description: A complete split bill app
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.19.6
+  cloud_firestore: ^4.7.0
+  uuid: ^4.0.1
+  url_launcher: ^6.2.10
+  contacts_service: ^0.6.3
+  intl: ^0.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

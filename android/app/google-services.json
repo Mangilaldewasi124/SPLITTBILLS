@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "30808455730",
+    "project_id": "splitbills-efba9",
+    "storage_bucket": "splitbills-efba9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30808455730:android:e493c76620594362e69a2b",
+        "android_client_info": {
+          "package_name": "com.example.split_bill_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBD1qxrqf_RG-7CqYf2pn2nDFT26Ra0Zxw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
